@@ -1,0 +1,60 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <!-- Define que es un proyecto Maven -->
+
+    <modelVersion>4.0.0</modelVersion>
+    <!-- Versión del modelo de Maven -->
+
+    <groupId>com.example</groupId>
+    <!-- Grupo o empresa del proyecto -->
+
+    <artifactId>demo</artifactId>
+    <!-- Nombre del proyecto -->
+
+    <version>0.0.1-SNAPSHOT</version>
+    <!-- Versión del proyecto -->
+
+    <packaging>jar</packaging>
+    <!-- Tipo de archivo que se genera (jar ejecutable) -->
+
+    <name>demo</name>
+    <!-- Nombre descriptivo del proyecto -->
+
+    <description>Demo project for Spring Boot</description>
+    <!-- Descripción del proyecto -->
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <!-- Grupo de Spring Boot -->
+
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <!-- Configuración base de Spring Boot -->
+
+        <version>3.2.5</version>
+        <!-- Versión de Spring Boot -->
+    </parent>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <!-- Librerías de Spring -->
+
+            <artifactId>spring-boot-starter-web</artifactId>
+            <!-- Permite crear APIs REST (controladores, JSON, servidor web) -->
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <!-- Plugin de Spring -->
+
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <!-- Permite ejecutar la app fácilmente -->
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
